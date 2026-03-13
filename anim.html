@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Animation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+</head>
+
+<body>
+  <div id="car"><img src="car.png.jpg" class="img"> </div>
+  <div class="box"></div>
+  <div class="box2"></div>
+  <style>
+    .box {
+      width: 150px;
+      height: 50px;
+      background: rgb(160, 47, 231);
+      margin: 50px auto;
+      transition: 0.5s;
+    }
+
+    .box:hover {
+      transform: rotate(15deg);
+      background: rgb(48, 12, 119);
+    }
+
+    .box2 {
+      width: 100px;
+      height: 100px;
+      background: rgb(135, 239, 37);
+      animation: change-color 5s linear infinite,
+        rectangle 5s infinite 2s linear
+    }
+
+    @keyframes change-color {
+      0% {
+        background: rgb(135, 239, 37);
+      }
+
+      50% {
+        background: rgb(239, 168, 37);
+      }
+
+      100% {
+        background: rgb(239, 37, 108);
+      }
+    }
+
+    @keyframes rectangle {
+      0% {
+        margin-left: 0px;
+        margin-top: 150px;
+      }
+
+      25% {
+        margin-left: 200px;
+        margin-top: 150px;
+      }
+
+      50% {
+        margin-left: 200px;
+        margin-top: 300px;
+      }
+
+      75% {
+        margin-left: 0px;
+        margin-top: 300px;
+      }
+
+      100% {
+        margin-left: 0px;
+        margin-top: 150px;
+      }
+    }
+
+    #car {
+      position: relative;
+    }
+
+    .img {
+      width: 300px;
+    }
+  </style>
+  <script>
+    let car = document.getElementById("car")
+    let leftPos = 0;
+    function moveCar() {
+      leftPos += 2
+      car.style.left = leftPos + "px";
+      requestAnimationFrame(moveCar)
+    }
+    requestAnimationFrame(moveCar)
+    
+  </script>
+</body>
+
+</html>

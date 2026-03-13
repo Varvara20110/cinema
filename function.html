@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Function</title>
+
+  <head>
+
+  <body>
+    <style>
+      .btn {
+        padding: 7px;
+        background: purple;
+        font-size: 20px;
+        color: aquamarine;
+        margin: 50px auto;
+      }
+    </style>
+    <button class="btn" onclick="sayhello()">Click</button>
+    <script>
+      function sayhello(){
+        let na_me = prompt("Enter your name")
+        alert("Welcome on my site "+na_me)
+      }
+      let user1_w = 5
+      let user1_h = 10
+      let user1_p = 2 * (user1_w + user1_h)
+      console.log(user1_p)
+
+      let user2_w = 3
+      let user2_h = 7
+      let user2_p = 2 * (user2_w + user2_h)
+      console.log(user2_p)
+
+      let user3_w = 15
+      let user3_h = 20
+      let user3_p = 2 * (user3_w + user3_h)
+      console.log(user3_p)
+
+      function getperimetr(a, b) {
+        P = 2 * (a + b)
+        return P
+      }
+      let result1 = getperimetr(5, 10)
+      let result2 = getperimetr(3, 7)
+      let result3 = getperimetr(15, 20)
+      let result = result1 + result2 + result3
+      console.log(result)
+
+      function iam(name) {
+        console.log("Hello " + name)
+      }
+      iam("Varvara")
+
+      function gerkvadrat(a) {
+        return a * a
+      }
+      let c = gerkvadrat(5)
+      console.log(c)
+
+
+    </script>
+  </body>
+</head>

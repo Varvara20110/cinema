@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Inc</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+</head>
+
+<body>
+  <style>
+    .header{
+      background-color: rgb(0, 148, 35);
+      height: 100px;
+      padding: 20px;
+      display: flex;
+    }
+    *{
+        padding: 0;
+        margin: 0;
+      }
+      .eco{
+        color: white;
+        font-size: 30px;
+      }
+      .a{
+        text-decoration: none;
+      }
+      .btn {
+        margin-left: 300px;
+        margin-right: 30px;
+      }
+      #contrast {
+        margin-left: 90px;
+      }
+      .menu_ul{
+        display: flex;
+        color: white;
+        font-size: 18px;
+      }
+  </style>
+  <header class="header">
+    <a href="#">
+      <h1 class="eco">ECO</h1>
+    </a>
+    <div class="btn">
+    <button id="text">Bigger text</button>
+    <button id="contrast">Bigger contrast</button>
+    </div>
+    <nav class="menu">
+      <ul class="menu_ul">
+        <li class="menu_li">Why is important</li>
+        <li class="menu_li">How to help</li>
+        <li class="menu_li">Functions</li>
+        <li class="menu_li">Contacts</li>
+      </ul>
+    </nav>
+  </header>
+  <script>
+    const icreaseTextButton = document.getElementById('text')
+    const toggleContrastButton = document.getElementById('contrast')
+    let textSize = 16;
+    let isHighContrast = false;
+    icreaseTextButton.onclick = function () {
+      
+      textSize += 2;
+      document.body.style.fontSize = textSize + 'px';
+    }
+    toggleContrastButton.onclick = function () {
+      isHighContrast = !isHighContrast;
+      if (isHighContrast) {
+        document.body.style.backgroundColor = '#000'
+        document.body.style.color = '#FFF';
+      } else {
+        document.body.style.backgroundColor = ''
+        document.body.style.color = '';
+      }
+    }
+
+  </script>
+</body>
+
+</html>

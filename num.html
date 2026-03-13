@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>JavaScript</title>
+</head>
+
+<body>
+  <style>
+    .topic {
+      font-size: 40px;
+      text-align: center;
+      margin-top: 50px;
+      margin-bottom: 20px;
+      color: rgb(50, 69, 162);
+      text-shadow: 2px 2px 2px black;
+    }
+
+    .rules {
+      font-size: 20px;
+      line-height: 35px;
+      font-family: cursive;
+      width: 25%;
+      margin: auto;
+      margin-bottom: 15px;
+    }
+
+    #guess_field {
+      display: block;
+      width: 10%;
+      margin: 10px auto;
+      padding: 5px;
+      border-radius: 15px;
+      border: 2px solid rgb(50, 69, 162);
+      font-size: 15px;
+    }
+
+    .btn {
+      padding: 10px;
+      border-radius: 15px;
+      background-color: rgb(183, 183, 255);
+      color: white;
+      text-shadow: 2px 2px 2px black;
+      width: 5%;
+      margin-left: 640px;
+      margin-top: 10px;
+      font-size: 20px;
+      transition: 0.7s;
+      border: none;
+    }
+
+    .btn:hover {
+      background-color: rgb(113, 113, 190);
+    }
+  </style>
+  <h1 class="topic">Guess the number</h1>
+  <p class="rules">Guess the number from 1 to 10</p>
+  <input type="number" id="guess_field" placeholder="Your number">
+  <button class="btn" onclick="checkguess()">Try</button>
+  <script>
+    function checkguess() {
+      let comp_min = 1
+      let comp_max = 10
+      let randomnumber = Math.floor(Math.random() * (comp_max - comp_min + 1)) + comp_min
+      let user_number = parseInt(document.getElementById("guess_field").value)
+      if(randomnumber == user_number) {
+        alert("Congratulations!")
+      }else{
+        alert("You`re wrong. It was "+randomnumber)
+      }
+    }
+  </script>
+
+</body>
+
+</html>
